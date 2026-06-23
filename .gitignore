@@ -1,0 +1,18 @@
+# Terraform local state and runtime folders
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+tfplan
+
+# Java / Maven build outputs
+target/
+*.class
+*.jar
+*.war
+
+# IDE & OS files
+.DS_Store
+.idea/
+*.iml
+.vscode/
